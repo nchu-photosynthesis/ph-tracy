@@ -1,0 +1,7 @@
+# Packages for building the documentation (see docs/conf.py).
+sphinx>=7.2
+furo
+myst-parser>=2.0
+# autodoc imports the program; numpy is the one package it needs for that
+# (Qt, pyqtgraph and pyserial are mocked in conf.py).
+numpy>=1.26

@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Recorded data, program logs and local settings
+data/
+logs/
+settings.json
+settings.tmp
+calibration.json
+calibration.json.tmp
+
+# Documentation build
+docs/_build/
+
+# Japanese translations of the documents, kept on the development PC only
+Japanese_docs/
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
