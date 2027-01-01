@@ -4,7 +4,7 @@
 
 The package is the PC side of the logger. A Raspberry Pi Pico 2 sends the
 electrode voltage and the temperature every 0.1 s over USB serial (firmware:
-the ph-tracy_rp2350 repository). This package records the data, converts the
+pH-Tracy_rp2350). This package records the data, converts the
 voltage to pH, shows live graphs, and does the pH calibration.
 
 Modules:

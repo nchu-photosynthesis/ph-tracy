@@ -10,8 +10,8 @@ abstract: >-
   board built around a Raspberry Pi Pico 2. The board sends the electrode voltage and the
   temperature every 0.1 s over USB. pH-Tracy records them, converts the voltage to pH, shows live
   graphs, and does the pH calibration. It is written in Python and runs on Windows, Linux and
-  macOS. The firmware of the Pico 2 and the hardware design are in the companion repository
-  ph-tracy_rp2350.
+  macOS. The firmware of the Pico 2 and the hardware design are in the companion project
+  pH-Tracy_rp2350.
 authors:
   - family-names: Sugimoto
     given-names: Kazuhiko

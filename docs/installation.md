@@ -11,7 +11,7 @@ pH-Tracy runs on Windows, Linux and macOS. It is a Python program: you install P
 | Python packages | PySide6-Essentials 6.8 or later, pyqtgraph 0.13.7 or later, pyserial 3.5 or later, numpy 1.26 or later. The setup script installs them from `requirements.txt` |
 | Disk space | about 400 MB for the `.venv` folder, plus the recorded data (about 3 MB per hour at the 0.1 s interval) |
 | Internet | needed once, for the setup script |
-| Logger hardware | the Pico 2 logger board of the ph-tracy_rp2350 repository, connected by USB. No driver is needed. Without the hardware, the built-in simulated Pico lets you try every function |
+| Logger hardware | the Pico 2 logger board of pH-Tracy_rp2350, connected by USB. No driver is needed. Without the hardware, the built-in simulated Pico lets you try every function |
 
 ## Windows
 
