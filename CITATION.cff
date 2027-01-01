@@ -1,0 +1,36 @@
+# Citation data of pH-Tracy (Citation File Format, https://citation-file-format.github.io/).
+# GitHub shows it under "Cite this repository"; Zenodo reads it when a release is archived.
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the data below."
+type: software
+title: "pH-Tracy: recorder and viewer for a pH electrode read directly by a Raspberry Pi Pico 2"
+abstract: >-
+  pH-Tracy is the PC program of a laboratory pH logger. A HORIBA 9618S-10D micro pH electrode
+  (glass electrode, reference electrode and thermistor in one probe) is read directly by a small
+  board built around a Raspberry Pi Pico 2. The board sends the electrode voltage and the
+  temperature every 0.1 s over USB. pH-Tracy records them, converts the voltage to pH, shows live
+  graphs, and does the pH calibration. It is written in Python and runs on Windows, Linux and
+  macOS. The firmware of the Pico 2 and the hardware design are in the companion repository
+  ph-tracy_rp2350.
+authors:
+  - family-names: Sugimoto
+    given-names: Kazuhiko
+    affiliation: "Institute of Molecular Biology, National Chung Hsing University"
+    email: sugimoto@nchu.edu.tw
+  - family-names: Terashima
+    given-names: Ichiro
+    affiliation: "Institute of Molecular Biology, National Chung Hsing University"
+    email: terashimaichiro@nchu.edu.tw
+    orcid: "https://orcid.org/0000-0001-7680-9867"
+version: "1.00"
+date-released: "2027-01-01"
+license: GPL-3.0-only
+repository-code: "https://github.com/nchu-photosynthesis/ph-tracy"
+url: "https://ph-tracy.readthedocs.io/"
+keywords:
+  - pH
+  - pH electrode
+  - data logger
+  - pH calibration
+  - Raspberry Pi Pico 2
+  - Python
