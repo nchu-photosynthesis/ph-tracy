@@ -15,8 +15,8 @@ live graphs, and does the pH calibration.
 * Recording runs in its own process, so it goes on if the window is closed or crashes.
 * A simulated Pico is built in, so every function can be tried without the hardware.
 
-The board, its firmware and the hardware design are in the companion repository
-**ph-tracy_rp2350**.
+The board, its firmware and the hardware design are in the companion project
+**pH-Tracy_rp2350**.
 
 pH-Tracy is free software under the GNU General Public License, version 3 (version 3 only).
 Copyright (C) 2026-2027 Kazuhiko Sugimoto, Ichiro Terashima.

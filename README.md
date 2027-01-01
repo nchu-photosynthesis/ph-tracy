@@ -9,7 +9,7 @@ Recorder and viewer for a pH electrode that is read directly by a Raspberry Pi P
 pH-Tracy is the PC program of a laboratory pH logger. A HORIBA 9618S-10D micro pH electrode (glass electrode, reference electrode and thermistor in one probe) is read directly by a small board built around a Raspberry Pi Pico 2. The board sends the electrode voltage and the temperature every 0.1 s over USB. pH-Tracy records them, converts the voltage to pH, shows live graphs, and does the pH calibration.
 
 - **This repository** is the PC program (Python). It runs on Windows, Linux and macOS.
-- [**ph-tracy_rp2350**](https://github.com/nchu-photosynthesis/ph-tracy_rp2350), the companion repository, holds the firmware of the Pico 2 and the hardware design (schematic, parts list, board layout, case).
+- [**pH-Tracy_rp2350**](https://github.com/nchu-photosynthesis/ph-tracy_rp2350), in the companion repository, is the firmware of the Pico 2 and the hardware design (schematic, parts list, board layout, case).
 
 Version 1.00. The documentation is published at <https://ph-tracy.readthedocs.io/>.
 
@@ -35,7 +35,7 @@ Version 1.00. The documentation is published at <https://ph-tracy.readthedocs.io
 | Python | 3.10 or later, 64-bit |
 | Python packages | PySide6-Essentials 6.8 or later, pyqtgraph 0.13.7 or later, pyserial 3.5 or later, numpy 1.26 or later (installed by the setup script from `requirements.txt`) |
 | Disk space | about 400 MB for the Python packages, plus the recorded data (about 3 MB per hour at the 0.1 s interval) |
-| Hardware | the Pico 2 logger board of ph-tracy_rp2350, connected by USB (no driver needed). Not needed for trying the program: choose the **SIM** port |
+| Hardware | the Pico 2 logger board of pH-Tracy_rp2350, connected by USB (no driver needed). Not needed for trying the program: choose the **SIM** port |
 
 ## Installation and first start
 
