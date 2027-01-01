@@ -85,7 +85,11 @@ On Linux and macOS: `.venv/bin/python tests/run_all.py`. The tests need no hardw
 
 ## Citation
 
-If you use pH-Tracy, please cite it by its DOI: [10.5281/zenodo.25866762](https://doi.org/10.5281/zenodo.25866762). This DOI stands for all versions and leads to the newest one; version 1.00 itself is [10.5281/zenodo.25866763](https://doi.org/10.5281/zenodo.25866763). Each release is archived at [Zenodo](https://zenodo.org/). The citation data is in [`CITATION.cff`](CITATION.cff); on GitHub, **Cite this repository** shows it in APA and BibTeX form.
+If you use pH-Tracy, please cite the version you used. For version 1.00:
+
+> Sugimoto K, Terashima I (2027) pH-Tracy: recorder and viewer for a pH electrode read directly by a Raspberry Pi Pico 2. Version 1.00. Zenodo. <https://doi.org/10.5281/zenodo.25866763>
+
+To refer to pH-Tracy without a version, leave out "Version 1.00." and use the DOI [10.5281/zenodo.25866762](https://doi.org/10.5281/zenodo.25866762), which stands for all versions and leads to the newest one. Each release is archived at [Zenodo](https://zenodo.org/). The citation data is in [`CITATION.cff`](CITATION.cff); on GitHub, **Cite this repository** shows it in APA and BibTeX form.
 
 The firmware and the hardware design have their own DOI: [10.5281/zenodo.25866775](https://doi.org/10.5281/zenodo.25866775).
 
