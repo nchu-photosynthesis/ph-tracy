@@ -1,7 +1,7 @@
 # Citation data of pH-Tracy (Citation File Format, https://citation-file-format.github.io/).
 # GitHub shows it under "Cite this repository"; Zenodo reads it when a release is archived.
 cff-version: 1.2.0
-message: "If you use this software, please cite it using the data below."
+message: "If you use this software, please cite it using the data below. Corresponding authors: Kazuhiko Sugimoto, Ichiro Terashima."
 type: software
 title: "pH-Tracy: recorder and viewer for a pH electrode read directly by a Raspberry Pi Pico 2"
 abstract: >-
@@ -13,6 +13,17 @@ abstract: >-
   macOS. The firmware of the Pico 2 and the hardware design are in the companion project
   pH-Tracy_rp2350.
 authors:
+  - family-names: Sugimoto
+    given-names: Kazuhiko
+    affiliation: "Institute of Molecular Biology, National Chung Hsing University"
+    email: sugimoto@nchu.edu.tw
+  - family-names: Terashima
+    given-names: Ichiro
+    affiliation: "Institute of Molecular Biology, National Chung Hsing University"
+    email: terashimaichiro@nchu.edu.tw
+    orcid: "https://orcid.org/0000-0001-7680-9867"
+# Corresponding authors.
+contact:
   - family-names: Sugimoto
     given-names: Kazuhiko
     affiliation: "Institute of Molecular Biology, National Chung Hsing University"
