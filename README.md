@@ -9,7 +9,7 @@ pH-Tracy is the PC program of a laboratory pH logger. A HORIBA 9618S-10D micro p
 - **This repository** is the PC program (Python). It runs on Windows, Linux and macOS.
 - [**ph-tracy_rp2350**](https://github.com/nchu-photosynthesis/ph-tracy_rp2350), the companion repository, holds the firmware of the Pico 2 and the hardware design (schematic, parts list, board layout, case).
 
-Version 1.00.
+Version 1.00. The documentation is published at <https://ph-tracy.readthedocs.io/>.
 
 ## Features
 
@@ -71,7 +71,7 @@ To try it without the hardware, choose **SIM** as the port and press **● Start
 | [Installation](docs/installation.md) | requirements, installation on Windows, Linux and macOS, updating, problems |
 | [User guide](docs/user_guide.md) | recording, pH calibration, viewer, traffic light and change detection, file format, simulated Pico. The same text opens from **Help → How to use** in the program |
 | [Development](docs/development.md) | how it works, files, tests, display languages, building the documentation |
-| API reference | generated from the code by Sphinx; see [Building this documentation](docs/development.md#building-this-documentation). The `docs` folder is ready for [Read the Docs](https://about.readthedocs.com/) (`.readthedocs.yaml`) |
+| [API reference](https://ph-tracy.readthedocs.io/en/latest/api/index.html) | generated from the code by Sphinx and published on [Read the Docs](https://about.readthedocs.com/) with the documents above. To build it yourself, see [Building this documentation](docs/development.md#building-this-documentation) |
 
 ## Tests
 
